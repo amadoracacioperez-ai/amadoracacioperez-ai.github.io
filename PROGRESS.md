@@ -18,6 +18,12 @@ Las instrucciones del proyecto están en [AGENTS.md](AGENTS.md) (`CLAUDE.md` apu
 - **Web terminada** (Amador, 2026-10-15: "dejémosla así"). Se queda tal cual está publicada. Las dudas
   de "Pendiente de Amador" son opcionales; mientras no diga otra cosa, todo sigue como está: las fichas del
   maratón y del Ironman, The Million Business Game y Adultopedia sin su papel.
+- **2026-12-07: dos páginas para la app de Google de los reels** (pedidas por Amador desde JARVIS):
+  `/reels-uploader/` (qué es la app) y `/reels-uploader/privacy/` (su política de privacidad). Google las exige
+  para pasar a «En producción» la app que sube los vídeos a sus canales de YouTube, y así los permisos dejan de
+  caducar cada 7 días. Son HTML estático en `public/reels-uploader/`, en inglés, con `noindex`, sin enlace desde
+  la web y fuera del sitemap. No nombran los canales ni llevan su correo: el contacto enlaza a `/#contact`. Si
+  cambia lo que hace la app (los permisos que pide a Google), hay que cambiar la política.
 
 ## Decisiones fijadas (2026-10-13)
 
@@ -186,3 +192,9 @@ Olaloom (sin enlace), XPAND (fuera) y logros deportivos.
       no aparece el selector, la tecla 3 no cambia nada y solo se descarga la escena `space`, sin errores.
     - AGENTS.md y README actualizados.
   - Amador da la web por terminada y la deja como está.
+- **2026-12-07 (páginas de la app de los reels):**
+  - `public/reels-uploader/index.html` y `public/reels-uploader/privacy/index.html`, con el estilo `space` en CSS
+    propio (sin JS ni las fuentes de la web). La política sale de lo que hace el código de verdad: los publicadores
+    de MRMONEY, REELS-VIDEOJUEGOS, REELS-BEST-VIDEOS y REELS-CURIOSIDADES piden `youtube.upload` y
+    `youtube.readonly`, y el de CANAL-DORMIR, `youtube` (listas y miniaturas).
+  - `astro check` sin errores, build correcto y las dos páginas fuera del sitemap. Capturas a 600 px miradas.
