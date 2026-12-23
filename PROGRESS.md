@@ -24,6 +24,10 @@ Las instrucciones del proyecto están en [AGENTS.md](AGENTS.md) (`CLAUDE.md` apu
   caducar cada 7 días. Son HTML estático en `public/reels-uploader/`, en inglés, con `noindex`, sin enlace desde
   la web y fuera del sitemap. No nombran los canales ni llevan su correo: el contacto enlaza a `/#contact`. Si
   cambia lo que hace la app (los permisos que pide a Google), hay que cambiar la política.
+- **2026-12-23: otras dos páginas iguales para la app de Google de JARVIS**, el planificador privado de Amador (él dio el
+  visto bueno desde JARVIS): `/jarvis/` y `/jarvis/privacy/`, en `public/jarvis/`. Van aparte porque la política tiene que
+  decir los servicios de Google que usa cada app: aquí, Calendar, Tasks y Gmail (solo lectura). También con `noindex`,
+  sin enlace desde la web y fuera del sitemap. Si cambian sus permisos, se cambia la política. `check` y `build`, bien.
 
 ## Decisiones fijadas (2026-10-13)
 
