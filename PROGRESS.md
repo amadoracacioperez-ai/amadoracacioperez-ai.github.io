@@ -28,6 +28,10 @@ Las instrucciones del proyecto están en [AGENTS.md](AGENTS.md) (`CLAUDE.md` apu
   visto bueno desde JARVIS): `/jarvis/` y `/jarvis/privacy/`, en `public/jarvis/`. Van aparte porque la política tiene que
   decir los servicios de Google que usa cada app: aquí, Calendar, Tasks y Gmail (solo lectura). También con `noindex`,
   sin enlace desde la web y fuera del sitemap. Si cambian sus permisos, se cambia la política. `check` y `build`, bien.
+- **2026-12-24: otras dos para la app que sube los vídeos del canal Work With Amador** (visto bueno de Amador desde JARVIS):
+  `/wwa-uploader/` y `/wwa-uploader/privacy/`, en `public/wwa-uploader/`. Copiadas de las de los reels, con `noindex`, sin
+  enlace y fuera del sitemap; estas sí nombran el canal. Si cambian sus permisos, se cambia la política. `check` y
+  `build`, bien.
 
 ## Decisiones fijadas (2026-10-13)
 
